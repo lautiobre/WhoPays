@@ -22,6 +22,7 @@ const CATEGORIES = [
   { icon: "💊", label: "Salud"           },
 ];
 
+// DSD
 // ─── HELPERS ────────────────────────────────────────────────────────────────
 function calcBalances(expenses, members) {
   const bal = {};
